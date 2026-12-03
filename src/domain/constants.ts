@@ -1,6 +1,8 @@
-export const MAX_EXPENSE_CENTS = (2 + 1) * 100 * 100;
-export const ALERT_THRESHOLD_PERCENT = 70 + 2;
-export const STUDENT_NAME = 'PENDIENTE: completar nombre completo';
+export const D1 = 2;
+export const D2 = 2;
+export const ALERT_THRESHOLD_PERCENT = 70 + D1;
+export const MAX_EXPENSE_CENTS = (D2 + 1) * 100 * 100;
+export const STUDENT_NAME = 'Gina Aguirre Mamani';
 
 export const CATEGORIES = {
   FOOD: 'Alimentación',

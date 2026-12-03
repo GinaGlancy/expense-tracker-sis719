@@ -1,6 +1,6 @@
 # Expense Tracker
 
-A personal expense tracking REST API built with TypeScript and Clean Architecture. It records expenses, stores reusable monthly category budgets, raises budget status alerts, and summarizes monthly spending. Student: **PENDING: enter full name**.
+A personal expense tracking REST API built with TypeScript and Clean Architecture. It records expenses, stores reusable monthly category budgets, raises budget status alerts, and summarizes monthly spending. Student: **Gina Aguirre Mamani**.
 
 ## Technologies
 

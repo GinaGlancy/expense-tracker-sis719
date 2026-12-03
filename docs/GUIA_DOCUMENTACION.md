@@ -2,7 +2,7 @@
 
 Use esta estructura en el PDF. Tome las capturas durante su propia ejecución; no se han generado evidencias en este documento.
 
-1. **Carátula.** Capture la portada terminada; incluya SIS-719, práctica, su nombre completo y fecha.
+1. **Carátula.** Capture la portada terminada; incluya SIS-719, práctica, el nombre **Gina Aguirre Mamani** y la fecha.
 2. **Herramientas elegidas.** Capture `node --version`, `npm --version` y `git --version`; explique TypeScript, Express, SQLite, Vitest y herramientas de calidad.
 3. **Instalación y configuración.** Capture `npm ci` y variables de entorno; explique `DATABASE_PATH` y puerto.
 4. **Creación del proyecto y dependencias.** Muestre `package.json` y `npm ls --depth=0`; explique cada dependencia directa y herramienta de desarrollo.

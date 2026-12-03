@@ -14,7 +14,7 @@
     "deps:check": "depcruise src --config .dependency-cruiser.cjs"
   },
   "keywords": [],
-  "author": "PENDING: enter full name",
+  "author": "Gina Aguirre Mamani",
   "license": "ISC",
   "description": "",
   "dependencies": {
