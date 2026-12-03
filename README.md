@@ -4,7 +4,7 @@ A personal expense tracking REST API built with TypeScript and Clean Architectur
 
 ## Technologies
 
-Node.js 22, npm 10, TypeScript 6.0.3, Express 5.3.0, better-sqlite3 13.2.0, Vitest 5.1.2, Supertest 7.3.2, ESLint 10.16.0, Prettier 3.10.1, Dependency Cruiser 18.9.0, tsx 4.23.15. Installed versions were inspected locally; the lockfile is authoritative for transitive versions.
+Node.js 22.16.0, npm 10.9.2, TypeScript 6.0.3, Express 5.3.0, better-sqlite3 12.11.1, Vitest 5.1.2, Supertest 7.3.2, ESLint 10.16.0, Prettier 3.10.1, Dependency Cruiser 18.9.0, and tsx 4.23.15. The lockfile is authoritative for transitive versions.
 
 ## Install and run
 
@@ -14,6 +14,8 @@ npm run dev
 ```
 
 The service listens on port 3000 by default. Set `PORT` to change it and `DATABASE_PATH` to change the SQLite file (default `expenses.sqlite`). The database is created automatically. Production build and start: `npm run build` then `npm start`.
+
+`better-sqlite3` is pinned to 12.11.1 because the v13 Windows install path can invoke `node-gyp` even when a prebuilt binary is bundled. Version 12.11.1 completed a clean `npm ci` on the project's Windows environment without requiring the missing C++ toolchain. See the upstream [Windows install issue](https://github.com/WiseLibs/better-sqlite3/issues/1503).
 
 ## Quality commands
 
